@@ -1,0 +1,6 @@
+@BulkSupplyChain_HostAddress = http://localhost:5268
+
+GET {{BulkSupplyChain_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

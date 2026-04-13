@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("BulkSupplyChain")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+026ab97ef3df95c11d6e2c731bdde98d438f3991")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+d51722489465e6263089aa92216a608278deae23")]
 [assembly: System.Reflection.AssemblyProductAttribute("BulkSupplyChain")]
 [assembly: System.Reflection.AssemblyTitleAttribute("BulkSupplyChain")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
